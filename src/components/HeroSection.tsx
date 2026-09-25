@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import type { Variants } from 'framer-motion';
 import watermarkImg from '../assets/watermark.png';
 import navinImg from '../assets/navin.jpg';
-import navinWalkImg from '../assets/navin_walk.jpg';
+//import navinWalkImg from '../assets/navin_walk.jpg';
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
