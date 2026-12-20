@@ -135,7 +135,7 @@ export const AboutSection: FC = () => {
               className="text-xs sm:text-sm md:text-[14.5px] font-light text-[#B3A497] leading-[1.85] tracking-wide mb-10 max-w-xl"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              I&apos;m <span className="text-[#F3DBB3] font-medium">Navin Vikas Narkhede</span>, an Associate Consultant and Full-Stack Developer with hands-on experience engineering enterprise banking applications and regulatory reporting systems using Java, Spring Boot, Microservices, and PostgreSQL. A <span className="text-[#F7E7C4] font-medium">University Rank 1 (CGPA 9.74)</span> scholar and <span className="text-[#F7E7C4] font-medium">C-DAC Mumbai</span> alumnus, I thrive at the intersection of high-throughput backend architecture, database optimization, and modern reactive frontends.
+              I&apos;m <span className="text-[#F3DBB3] font-medium">Navin Vikas Narkhede</span>, an Associate Consultant and Java Backend Developer at Intellect Design Arena, working on enterprise banking software for asset-liability management, treasury and regulatory reporting. I build REST APIs with Java 17 and Spring Boot, write SQL that runs on both PostgreSQL and Oracle, and trace production issues through logs and code. An Integrated MCA <span className="text-[#F7E7C4] font-medium">First Rank holder (CGPA 9.74)</span> and <span className="text-[#F7E7C4] font-medium">C-DAC Mumbai</span> alumnus, I now mentor PG-DAC students at SM VITA.
             </motion.p>
 
             {/* Concise 4-Item Achievement Metrics Grid */}
@@ -149,10 +149,10 @@ export const AboutSection: FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#F4EBE2] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  15+
+                  1.3
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  BFSI APIs Built
+                  Years at Intellect
                 </span>
               </div>
 
@@ -165,7 +165,7 @@ export const AboutSection: FC = () => {
                   9.74
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  MCA CGPA (Rank 1)
+                  MCA CGPA (First Rank)
                 </span>
               </div>
 
@@ -175,10 +175,10 @@ export const AboutSection: FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#F4EBE2] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  30%
+                  3
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  MTTR Reduction
+                  Academic Awards
                 </span>
               </div>
 
@@ -188,10 +188,10 @@ export const AboutSection: FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#D4AF37] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  20+
+                  2
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  Prod Defect Fixes
+                  C-DAC Batches Mentored
                 </span>
               </div>
             </motion.div>
@@ -298,7 +298,7 @@ export const AboutSection: FC = () => {
                       NAVIN VIKAS NARKHEDE
                     </span>
                     <span className="block text-[9px] font-mono text-[#C4B29E] tracking-wider">
-                      MCA Rank 1 • C-DAC Mumbai
+                      MCA First Rank • C-DAC Mumbai
                     </span>
                   </div>
                   <span 
