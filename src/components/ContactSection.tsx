@@ -120,7 +120,7 @@ export const ContactSection: FC = () => {
               {/* Social / External Channels */}
               <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-[#8C6D4F]/20">
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/navinnarkhede2001/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-4 py-2 text-[10px] font-mono tracking-wider uppercase rounded-sm border border-[#8C6D4F]/40 hover:border-[#D4AF37] bg-[#120F0C] text-[#E8D7C5] hover:text-[#F3DBB3] transition-colors flex items-center gap-1.5"
@@ -129,7 +129,7 @@ export const ContactSection: FC = () => {
                   <span className="text-[10px]">↗</span>
                 </a>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/navinnarkhede"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-4 py-2 text-[10px] font-mono tracking-wider uppercase rounded-sm border border-[#8C6D4F]/40 hover:border-[#D4AF37] bg-[#120F0C] text-[#E8D7C5] hover:text-[#F3DBB3] transition-colors flex items-center gap-1.5"
