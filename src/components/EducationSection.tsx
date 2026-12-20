@@ -27,50 +27,70 @@ const educationData: EducationItem[] = [
     degree: 'PG-DAC (C-DAC)',
     institution: 'SM VITA, Mumbai',
     year: '2025',
-    grade: '70%',
+    grade: 'Grade A • 70%',
     description:
-      'Post Graduate Diploma in Advanced Computing focusing on enterprise architecture, scalable backend systems, Java technologies, microservices, and modern database management.',
-    tags: ['Advanced Computing', 'Enterprise Java', 'Microservices', 'System Design'],
+      'Post Graduate Diploma in Advanced Computing (Grade A, Project Work A+): Core Java, data structures, DBMS and SQL, web technologies and Java enterprise application development.',
+    tags: ['Core Java', 'Spring Boot', 'DBMS & SQL', 'Web Technologies'],
   },
   {
     id: 'edu-02',
     degree: 'Integrated MCA',
-    institution: 'North Maharashtra University, Jalgaon',
+    institution: 'IMR Jalgaon (KBC North Maharashtra University)',
     year: '2024',
     grade: '86.97% • CGPA 9.74',
     description:
       '5-Year Integrated Master of Computer Applications covering core algorithms, object-oriented system modeling, software engineering, and database systems architecture.',
     tags: ['Algorithms', 'Data Structures', 'Software Engineering', 'Database Systems'],
   },
+  {
+    id: 'edu-03',
+    degree: 'HSC (Science, PCMB)',
+    institution: "DNCVP's Arts & Science College, Jalgaon",
+    year: '2019',
+    grade: 'Maharashtra State Board',
+    description:
+      'Higher Secondary Certificate in Science with Physics, Chemistry, Mathematics and Biology.',
+    tags: ['Physics', 'Chemistry', 'Mathematics', 'Biology'],
+  },
+  {
+    id: 'edu-04',
+    degree: 'SSC',
+    institution: 'B.U.N. Raisoni School, Jalgaon',
+    year: '2017',
+    grade: 'Maharashtra State Board',
+    description:
+      'Schooling from Junior KG to Class 10.',
+    tags: ['Schooling'],
+  },
 ];
 
 const achievementsData: AchievementItem[] = [
   {
     id: 'ach-01',
-    title: 'Rank 1 — Gold Medalist',
-    organization: 'Integrated MCA Program',
-    year: '2024',
+    title: 'Academic Excellence Award — First Rank',
+    organization: 'IMR Jalgaon • Integrated MCA (5th year)',
+    year: '2023–24',
     badge: '1ST RANK',
     description:
-      'Secured 1st Rank across the entire Integrated MCA cohort with a stellar 9.74 CGPA (86.97% aggregate).',
+      'First Rank in academics for the year 2023–24 in the Integrated MCA programme at IMR Jalgaon, presented at Synergy 2025. Graduated with CGPA 9.74.',
   },
   {
     id: 'ach-02',
-    title: '6th University Rank',
-    organization: 'KBC North Maharashtra University',
-    year: '2024',
-    badge: 'TOP 10 MERIT',
+    title: '2nd Rank — Integrated MCA (3rd year)',
+    organization: 'IMR Jalgaon • Synergy 2023',
+    year: '2023',
+    badge: '2ND RANK',
     description:
-      'Secured 6th Rank across the entire university faculty in the master’s degree program.',
+      'Secured 2nd Rank in third-year Integrated MCA academics, announced at Synergy 2023, the annual academic and technical fest of IMR Jalgaon.',
   },
   {
     id: 'ach-03',
     title: "Director's Appreciation Award",
-    organization: 'SM VITA / NMU Academic Council',
-    year: '2024',
-    badge: 'HONORARY AWARD',
+    organization: 'IMR Jalgaon',
+    year: '2023–24',
+    badge: 'DIRECTOR AWARD',
     description:
-      'Conferred prestigious Director’s Appreciation Award for outstanding academic and technical contributions.',
+      'Director’s Appreciation Award 2023–24 from IMR Jalgaon for academic performance and contribution during the Integrated MCA programme.',
   },
 ];
 
@@ -150,7 +170,7 @@ export const EducationSection: FC = () => {
             className="text-xs sm:text-sm font-light text-[#A8988B] max-w-sm mt-4 md:mt-0 leading-relaxed"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            Rigorous algorithmic foundations, advanced computational training, and recognized university-level honors.
+            Strong computer-science foundations, C-DAC advanced computing training, and academic honours from IMR Jalgaon.
           </p>
         </motion.div>
 
