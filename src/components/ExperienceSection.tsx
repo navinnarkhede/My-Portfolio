@@ -16,17 +16,17 @@ const journey: RouteStop[] = [
   {
     id: '01',
     year: 'SEP 2025 - PRESENT',
-    title: 'PRODUCT ENGINEER / ASSOCIATE CONSULTANT',
+    title: 'ASSOCIATE CONSULTANT',
     organization: 'INTELLECT DESIGN ARENA LTD. • MUMBAI',
     description:
-      'Engineering and maintaining microservices-based enterprise applications using Java, Spring Boot, REST APIs, and PostgreSQL for BFSI solutions.',
+      'Developing and maintaining enterprise banking applications for asset-liability management, treasury and regulatory reporting using Java, Spring Boot, PostgreSQL and Oracle.',
     highlights: [
-      'Designed, developed, and enhanced 15+ RESTful APIs supporting regulatory reporting, transaction processing, and core banking functionalities.',
-      'Optimized SQL queries across PostgreSQL, Oracle, and MySQL databases, markedly boosting query execution speeds.',
-      'Investigated and resolved 20+ production issues related to APIs, database operations, and application stability, reducing resolution time by 30%.',
-      'Collaborated in Agile development, sprint planning, code reviews, UAT support, and mission-critical production releases.',
+      'Build and enhance REST APIs in Spring Boot with a controller–service–DAO structure, using Spring Data JPA and Hibernate for persistence.',
+      'Write, debug and tune SQL queries, keeping database logic compatible with both PostgreSQL and Oracle.',
+      'Investigate production and UAT issues end to end: application logs, backend execution flow, Postman reproduction, root cause and fix.',
+      'Fix static-code-analysis (security scan) findings without changing behaviour, and work in Agile sprints with code reviews and release support.',
     ],
-    tech: ['Java 8+', 'Spring Boot', 'Microservices', 'REST APIs', 'PostgreSQL', 'Oracle', 'MySQL', 'Agile BFSI'],
+    tech: ['Java 17', 'Spring Boot', 'Spring Data JPA', 'REST APIs', 'PostgreSQL', 'Oracle', 'Angular', 'Agile'],
   },
   {
     id: '02',
@@ -34,14 +34,14 @@ const journey: RouteStop[] = [
     title: 'SOFTWARE DEVELOPMENT INTERN',
     organization: 'MASAHEB INFOTECH PVT. LTD. • PUNE',
     description:
-      'Developed and maintained 3+ full-stack web applications using Java, Spring Boot, React.js, Angular, and REST APIs.',
+      'Built the React.js front end of an online shopping web application and worked on full-stack features with REST APIs and SQL databases.',
     highlights: [
-      'Designed and implemented secure RESTful APIs for user management, authentication, and business workflow automation.',
-      'Integrated frontend applications with backend services, improving data flow and overall application performance.',
-      'Designed relational database schemas and wrote optimized SQL queries for efficient data retrieval and storage.',
-      'Collaborated with senior developers in Agile sprint cycles and contributed actively to code reviews and defect resolution.',
+      'Product catalogue, basket, checkout and email login built in React.js, with Firebase Authentication and Cloud Firestore.',
+      'Stripe card payments (test mode) through a Firebase Cloud Functions + Express API that creates PaymentIntents on the server.',
+      'Integrated front-end screens with Java/Spring Boot REST APIs and SQL databases on full-stack features.',
+      'Took part in debugging, testing, code reviews and defect resolution with senior developers.',
     ],
-    tech: ['Java', 'Spring Boot', 'React.js', 'Angular', 'REST APIs', 'PostgreSQL', 'SQL Optimization'],
+    tech: ['React.js', 'JavaScript', 'Firebase', 'Stripe', 'REST APIs', 'Java', 'SQL'],
   },
 ];
 
