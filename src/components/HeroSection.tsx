@@ -218,17 +218,17 @@ export const HeroSection: FC = () => {
               >
                 {/* Line 1: I ARCHITECT */}
                 <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.85)]">
-                  I ARCHITECT
+                  I BUILD
                 </span>
 
                 {/* Line 2: SCALABLE */}
                 <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
-                  SCALABLE
+                  RELIABLE
                 </span>
 
                 {/* Line 3: ENTERPRISE SYSTEMS */}
                 <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#DFBE8A] via-[#9B7640] to-[#342410] drop-shadow-[0_10px_30px_rgba(155,118,64,0.4)]">
-                  ENTERPRISE SYSTEMS
+                  BACKEND SYSTEMS
                 </span>
               </h1>
             </motion.div>
@@ -239,7 +239,7 @@ export const HeroSection: FC = () => {
                 className="text-[10px] sm:text-[11px] md:text-xs font-normal tracking-[0.24em] uppercase text-[#C4B29E]"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                FULL STACK DEVELOPER <span className="text-[#8C6D4F] mx-1">•</span> BFSI &amp; MICROSERVICES <span className="text-[#8C6D4F] mx-1">•</span> SPRING BOOT &amp; REACT
+                JAVA BACKEND DEVELOPER <span className="text-[#8C6D4F] mx-1">•</span> BFSI <span className="text-[#8C6D4F] mx-1">•</span> SPRING BOOT &amp; SQL
               </p>
             </motion.div>
 
@@ -250,9 +250,9 @@ export const HeroSection: FC = () => {
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
               <p>
-                Engineering high-concurrency microservices and mission-critical banking applications.
+                Building enterprise banking applications with Java, Spring Boot, PostgreSQL and Oracle.
                 <br />
-                Where resilient Java architectures meet reactive interfaces and production-grade stability.
+                Clean REST APIs, careful SQL and patient production debugging.
               </p>
             </motion.div>
 
