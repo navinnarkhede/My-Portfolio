@@ -4,10 +4,10 @@ import type { Variants } from 'framer-motion';
 
 const bentoCategories = [
   {
-    title: 'ENTERPRISE BACKEND ARCHITECTURE',
+    title: 'JAVA BACKEND DEVELOPMENT',
     badge: 'CORE DISCIPLINE',
     items: [
-      'Java 8+',
+      'Java 17',
       'Spring Boot',
       'Microservices',
       'Spring Security',
@@ -19,8 +19,8 @@ const bentoCategories = [
       'Maven',
     ],
     description:
-      'Architecting scalable, fault-tolerant enterprise backend services, modular microservices, high-throughput RESTful endpoints, and secure role-based authorization in BFSI production environments.',
-    stat: 'MICROSERVICES & REST',
+      'Building REST APIs and business logic with Java and Spring Boot in a layered controller–service–DAO design, with Spring Data JPA, Hibernate and Spring Security.',
+    stat: 'SPRING BOOT & REST',
     colSpan: 'lg:col-span-7',
   },
   {
@@ -28,26 +28,26 @@ const bentoCategories = [
     badge: 'CLIENT SYSTEMS',
     items: ['React.js', 'Angular', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS'],
     description:
-      'Developing dynamic, responsive single-page web applications, robust state management architectures, and clean user interfaces connected to enterprise APIs.',
+      'Building responsive single-page screens in Angular and React.js and connecting them to backend REST APIs.',
     stat: 'MODERN UI / UX',
     colSpan: 'lg:col-span-5',
   },
   {
     title: 'DATABASE ENGINEERING & PERSISTENCE',
     badge: 'ACID & RELATIONAL',
-    items: ['PostgreSQL', 'Oracle DB', 'MySQL', 'Firebase (NoSQL)', 'SQL Tuning', 'Schema Design'],
+    items: ['PostgreSQL', 'Oracle DB', 'MySQL', 'Firebase Firestore', 'SQL Tuning', 'Schema Design'],
     description:
-      'Specialized in normalized relational database modeling, complex SQL query tuning, transaction isolation, and high-performance persistence across enterprise databases.',
+      'Writing and tuning SQL for PostgreSQL and Oracle, keeping the same logic working on both databases, and designing relational schemas.',
     stat: 'QUERY OPTIMIZATION',
     colSpan: 'lg:col-span-5',
   },
   {
-    title: 'TESTING, DEVOPS & TOOLING',
-    badge: 'PRODUCTION RELIABILITY',
-    items: ['JUnit', 'Mockito', 'Git', 'GitHub', 'Jenkins', 'Postman', 'IntelliJ IDEA', 'VS Code', 'Linux', 'Figma'],
+    title: 'TOOLS, TESTING & LEARNING',
+    badge: 'DAILY TOOLKIT',
+    items: ['Git', 'GitHub', 'Maven', 'Postman', 'JUnit', 'Mockito', 'IntelliJ IDEA', 'VS Code', 'Linux', 'Learning: Docker, Kubernetes, AWS'],
     description:
-      'Test-driven development with unit and integration test coverage, automated Jenkins CI/CD workflows, comprehensive Postman API collections, and Linux production operations.',
-    stat: 'AGILE CI/CD',
+      'Postman for API testing and issue reproduction, Git and Maven for everyday delivery, unit tests with JUnit and Mockito, and Linux for logs and deployments. Currently learning Docker, Kubernetes and AWS.',
+    stat: 'API TESTING & GIT',
     colSpan: 'lg:col-span-7',
   },
 ];
